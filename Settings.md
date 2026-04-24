@@ -5,9 +5,12 @@ Configure InvoBharat to suit your business needs.
 ## 🏢 Business Profile
 
 This is the most important section. See [[Getting Started#Initial-Setup]] for details on setting up your Name, GSTIN, Logo, and Signature.
+*   **Real-time Formatting**: Phone numbers, PAN, and GSTIN fields feature auto-masking to prevent entry errors.
+*   **Auto-State Mapping**: Entering your GSTIN will automatically set the Business State for you.
 
 ## 🎨 Appearance
 *   **Theme Mode**: Switch between **Light** and **Dark** mode. InvoBharat respects your system preference by default.
+*   **Audit Logs**: Access the [[Audit Logs]] tab to track all changes made to your data.
 
 ## 💾 Backup & Restore
 

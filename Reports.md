@@ -21,18 +21,19 @@ Tracks all incoming payments linked to invoices.
 *   **Reference**: Transaction ID (if applicable).
 *   **Client**: Who paid.
 
-## 📋 Audit Report
+## 📋 Audit Logs
 
-*(Advanced)* The Audit Report logs critical system actions for security and transparency.
-*   Creation of Invoices.
-*   Deletions.
-*   Modifications to core data.
+The system tracks all critical actions for security and transparency. For a detailed guide on how to read and use these, see the [[Audit Logs]] page.
+*   Invoice creation and deletions.
+*   Profile modifications.
+*   System-wide configuration changes.
 
-## 📤 GSTR-1 Export
-For tax filing, you can export your sales data in a CSV format compatible with the GSTR-1 offline tool.
-*   Go to **Dashboard** or **Reports**.
-*   Select the period.
-*   Click **Export to CSV**.
+## 📤 GSTR-1 & GSTR-3B Exports
+For tax filing, you can export your sales data in CSV formats compatible with the GSTR offline tools.
+*   **GSTR-1**: Detailed sales data.
+*   **GSTR-3B**: Summary reports for monthly tax payment.
+*   Go to **Dashboard** > **Quick Actions**.
+*   Select the period and click **Export**.
 
 ---
 **Next**: Configuring [[Settings]].

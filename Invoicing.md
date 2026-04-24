@@ -11,6 +11,8 @@ Creating professional invoices is the core feature of InvoBharat. This guide cov
 *   **Select Client**: Choose an existing client from the dropdown.
 *   **Add New**: If it's a new client, click the "+" icon to add them instantly (See [[Client Management]]).
 *   **Auto-Fill**: Once selected, the client's Address and GSTIN are automatically populated.
+*   **Smart Masking**: As you type GSTINs or PANs, they are automatically formatted and validated in real-time.
+*   **Auto-State Mapping**: Entering a valid GSTIN automatically populates the **State** field based on the state code prefix.
 *   **Place of Supply**: Verified automatically. If Client State != Business State, **IGST** is applied. Otherwise, **CGST + SGST** is applied.
 
 ### Step 2: Invoice Details
@@ -30,6 +32,8 @@ Creating professional invoices is the core feature of InvoBharat. This guide cov
 
 ### Step 5: Save & Actions
 Click **Save**. You will be redirected to the Invoice Preview.
+*   **Indian Numbering**: All amounts are displayed in the Indian numbering system (**Lakh/Crore**).
+*   **Amount in Words**: Legally standard "Rupees and Paise Only" format is auto-generated for the PDF.
 
 ## 🖨️ Invoice Actions
 

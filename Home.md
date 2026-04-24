@@ -16,8 +16,10 @@ To empower freelancers, small businesses, and shop owners with a tool that:
 | **Smart Dashboard** | Visualize your financial health with charts for Revenue and Tax Liability. |
 | **Instant Invoicing** | Create GST-compliant invoices with auto-calculated taxes. |
 | **Inventory System** | Manage products/services with HSN/SAC codes and tax slabs. |
-| **Client Management** | Store client details for quick reuse. |
-| **Reports** | Generate Aging Reports, Ledgers, and GSTR-1 compatible exports. |
+| **Client Management** | Store client details once and auto-fill them forever. |
+| **Reports** | Generate Aging Reports, Ledgers, and **GSTR-1 & GSTR-3B** exports. |
+| **📝 Audit Logs** | Track all changes to invoices and profiles for better accountability. |
+| **🇮🇳 Indian First** | Lakh/Crore numbering, Cheque-style Words, and GSTIN-to-State mapping. |
 | **Customizable** | Personalize with your logo, signature, and color themes. |
 
 ## 📚 Documentation Guide
@@ -33,7 +35,8 @@ To empower freelancers, small businesses, and shop owners with a tool that:
 
 ### Advanced
 - [[Dashboard]] - Understanding the analytics.
-- [[Reports]] - Exporting data and viewing financial reports.
+- [[Reports]] - Exporting data and viewing financial reports (GSTR-1/3B).
+- [[Audit Logs]] - Tracking changes for compliance.
 - [[Settings]] - Configuration, Backups, and Customization.
 
 ### For Developers

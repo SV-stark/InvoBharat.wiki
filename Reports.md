@@ -1,6 +1,30 @@
 # Reports
 
-InvoBharat provides powerful reporting tools to help you analyze your earnings and outstanding payments.
+InvoBharat provides powerful reporting tools to help you analyze your earnings, outstanding payments, and prepare for tax filing.
+
+## 📤 GSTR-1 & GSTR-3B CSV Exports
+
+For Indian businesses, GST compliance is simplified. InvoBharat exports your invoice data into standardized CSV spreadsheets ready for the GST Offline Tool and tax portals.
+
+### GSTR-1 (Detailed Sales Report)
+The GSTR-1 export prepares details of your outward supplies.
+*   **Automatic Type Detection**: The export automatically adds a **Type** column, categorizing transactions as:
+    *   `B2B`: If the client has a registered **GSTIN**.
+    *   `B2C`: If the client does not have a GSTIN.
+*   **HSN Details**: The export generates columns for **HSN Details** (HSN/SAC codes) and **HSN Description** for your items. This satisfies the GSTR-1 HSN Summary reporting requirement.
+*   **Tax Splits**: Fully separates taxable values, CGST, SGST, IGST, and cess amounts.
+
+### GSTR-3B (Summary Report)
+A summarized report to help you quickly calculate your monthly tax liabilities.
+*   Shows total taxable value and split tax values (CGST, SGST, IGST) grouped by tax rates.
+
+### How to Export:
+1.  Navigate to **Dashboard** > **Quick Actions** (or **Reports**).
+2.  Click **Export GSTR CSV**.
+3.  Select the desired period (e.g. Current Quarter, Custom Date Range).
+4.  Choose the export directory and click **Export**.
+
+---
 
 ## 🕒 Aging Report
 
@@ -13,6 +37,8 @@ The **Aging Report** is critical for maintaining cash flow. It shows you which c
     *   **90+ Days**: Critically overdue.
 3.  Use this to prioritize which clients to follow up with.
 
+---
+
 ## 💳 Payment History
 
 Tracks all incoming payments linked to invoices.
@@ -21,19 +47,14 @@ Tracks all incoming payments linked to invoices.
 *   **Reference**: Transaction ID (if applicable).
 *   **Client**: Who paid.
 
+---
+
 ## 📋 Audit Logs
 
 The system tracks all critical actions for security and transparency. For a detailed guide on how to read and use these, see the [[Audit Logs]] page.
 *   Invoice creation and deletions.
 *   Profile modifications.
 *   System-wide configuration changes.
-
-## 📤 GSTR-1 & GSTR-3B Exports
-For tax filing, you can export your sales data in CSV formats compatible with the GSTR offline tools.
-*   **GSTR-1**: Detailed sales data.
-*   **GSTR-3B**: Summary reports for monthly tax payment.
-*   Go to **Dashboard** > **Quick Actions**.
-*   Select the period and click **Export**.
 
 ---
 **Next**: Configuring [[Settings]].

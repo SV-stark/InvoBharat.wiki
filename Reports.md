@@ -2,7 +2,7 @@
 
 InvoBharat provides powerful reporting tools to help you analyze your earnings, outstanding payments, and prepare for tax filing.
 
-## 📤 GSTR-1 & GSTR-3B CSV Exports
+## 📥 GSTR-1 & GSTR-3B CSV Exports
 
 For Indian businesses, GST compliance is simplified. InvoBharat exports your invoice data into standardized CSV spreadsheets ready for the GST Offline Tool and tax portals.
 
@@ -23,6 +23,23 @@ A summarized report to help you quickly calculate your monthly tax liabilities.
 2.  Click **Export GSTR CSV**.
 3.  Select the desired period (e.g. Current Quarter, Custom Date Range).
 4.  Choose the export directory and click **Export**.
+
+---
+
+## 📥 GSTR-1 JSON Import (Data Migration)
+
+To migrate from other billing/accounting software or historical records, you can import invoices directly using standard GSTR-1 JSON files (the exact format generated for upload to the GST Portal).
+
+### Supported Transactions:
+*   **B2B Invoices**: Business-to-Business registered supplies (`b2b` section). Creates standard client profile and invoice entries.
+*   **Credit & Debit Notes**: Registered note adjustments (`cdnr` section) are automatically mapped to Credit/Debit note invoice types.
+*   **B2CL (Large Consumer)**: Business-to-Large Consumer transactions (`b2cl` section) are mapped as B2C invoice entries.
+
+### How to Import:
+1.  On the **Dashboard** (mobile/desktop), click **Import GSTR-1 JSON** under Quick Actions.
+2.  Choose one or more `.json` files in the file picker.
+3.  Click Open/Select. The app parses the schemas, automatically resolves places of supply, maps GSTIN digits to Indian state names, links items, and imports invoices into your database.
+4.  A popup summary will show the successfully imported count and any parse errors.
 
 ---
 

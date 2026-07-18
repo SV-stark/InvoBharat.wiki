@@ -13,6 +13,7 @@ Creating professional invoices is the core feature of InvoBharat. This guide cov
 *   **Auto-Fill**: Once selected, the client's Address and GSTIN are automatically populated.
 *   **Smart Masking**: As you type GSTINs or PANs, they are automatically formatted and validated in real-time.
 *   **Auto-State Mapping**: Entering a valid GSTIN automatically populates the **State** field based on the state code prefix.
+*   **Auto-PAN Extraction**: Typing or entering a GSTIN automatically extracts the client's PAN and populates the PAN field instantly.
 *   **Place of Supply**: Verified automatically. If Client State != Business State, **IGST** is applied. Otherwise, **CGST + SGST** is applied.
 
 ### Step 2: Invoice Details
@@ -45,6 +46,7 @@ Once saved, you can:
 *   **Print**: Send directly to your printer.
 *   **PDF**: Save as a High-Quality PDF.
 *   **Email Invoice**: Send directly via SMTP configuration (or Windows/Linux Share sheets).
+*   **E-Invoice Export**: Export a compliant v1.1 NIC GST E-Invoice payload in JSON format. Available from the Material Detail screen and Windows Fluent Dashboard Quick Actions. The exporter automatically resolves state codes, extracts pincodes, and maps standard unit codes.
 *   **Duplicate**: Create a copy of this invoice (uses the default series prefix and next sequence).
 *   **Cancel**: Mark the invoice as void without deleting the record (good for audit trails).
 *   **Mark as Paid/Unpaid**: Track payment status and record partial payments.

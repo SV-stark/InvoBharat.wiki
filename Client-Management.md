@@ -11,7 +11,10 @@ Efficiently managing your client database saves time and ensures accurate billin
 *   **Name**: The legal name of the business or individual.
 *   **GSTIN**: Goods and Services Tax Identification Number.
     *   *Validation*: InvoBharat validates the format of the GSTIN.
-    *   *Auto-State*: The State is automatically derived from the first 2 digits of the GSTIN (e.g., "27" for Maharashtra).
+    *   *Auto-State*: The State is automatically derived from the first 2 digits of the GSTIN (e.g., "27" for Maharashtra) across all client forms (standard, material, and wizard dialogs).
+    *   *Auto-PAN Extraction*: Entering a GSTIN automatically extracts the client's PAN and populates it.
+*   **PAN**: Permanent Account Number.
+    *   *Auto-Extraction*: Automatically extracted from the 3rd to 12th characters of a valid GSTIN for rapid entry, though it can also be entered or edited manually.
 *   **Address**: Billing address.
 *   **Contact**: Email and Phone (useful for directory reference).
 

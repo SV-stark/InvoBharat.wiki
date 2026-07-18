@@ -23,6 +23,7 @@ You can send invoices directly from InvoBharat using your email provider's SMTP 
 
 ## 📄 PDF Invoice Layouts
 *   **Style**: Choose between `Modern`, `Professional`, `Minimal`, `Classic`, `Corporate`, or `Creative`.
+    *   *Theme Color Branding*: The `Professional` and `Minimal` templates automatically apply your profile's custom theme color (`themeColor` from profile configuration) to headers, dividers, borders, and text accents.
 *   **HSN Summary**: Toggle the **HSN-wise tax summary table** in the PDF footer ON or OFF. When enabled, it groups items by HSN code and breaks down CGST, SGST, and IGST rates and amounts per HSN/SAC code.
 
 ## 🎨 Appearance

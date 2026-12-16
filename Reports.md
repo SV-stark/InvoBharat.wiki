@@ -56,13 +56,18 @@ The **Aging Report** is critical for maintaining cash flow. It shows you which c
 
 ---
 
-## 💳 Payment History
+## 💳 Payment History & TDS (Form 26AS)
 
-Tracks all incoming payments linked to invoices.
-*   **Date**: When the payment was received.
-*   **Mode**: Cash, Bank Transfer, UPI, Cheque.
-*   **Reference**: Transaction ID (if applicable).
-*   **Client**: Who paid.
+Tracks all incoming payments and TDS deductions linked to invoices.
+*   **Quick TDS Presets**: One-click **1% (194C Ind)**, **2% (194C Co)**, and **10% (194J)** presets in payment dialogs.
+*   **TDS Summary (26AS)**: Navigate to **Reports** > **TDS Summary (26AS)** to view client-wise TDS credits by Financial Year and export a Form 26AS reconciliation CSV.
+
+---
+
+## 🧾 TallyPrime XML & GSTR-1 Portal JSON
+
+*   **GSTR-1 Portal JSON**: Export GST Offline Tool / Portal compliant JSON (`b2b`, `b2cl`, `b2cs`, `cdnr`, `cdnur`, `exp`, `hsn`, and `doc_issue` for cancelled invoices).
+*   **Tally XML Export**: Export balanced TallyPrime / Tally.ERP 9 XML vouchers (`Sales`, `Credit Note`, `Debit Note`, `Output UTGST`, `Output GST Cess`, and `Round Off`).
 
 ---
 

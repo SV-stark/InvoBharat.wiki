@@ -10,4 +10,5 @@
   * [[Audit Logs]]
   * [[Settings]]
 * **Development**
+  * [[MCP Server]]
   * [[Developer Guide]]

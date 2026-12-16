@@ -17,7 +17,8 @@ To empower freelancers, small businesses, and shop owners with a tool that:
 | **Instant Invoicing** | Create GST-compliant invoices with auto-calculated taxes. |
 | **Inventory System** | Manage products/services with HSN/SAC codes and tax slabs. |
 | **Client Management** | Store client details once and auto-fill them forever. |
-| **Reports** | Generate Aging Reports, Ledgers, and **GSTR-1 & GSTR-3B** exports. |
+| **Reports** | Generate Aging Reports, Client Ledgers, **TDS (Form 26AS)**, **Tally XML**, and **GSTR-1 / GSTR-3B** exports. |
+| **🤖 MCP Server** | Standalone read-write `invobharat-mcp.exe` for AI assistants (Claude Desktop, Antigravity, Cursor, Codex). |
 | **📝 Audit Logs** | Track all changes to invoices and profiles for better accountability. |
 | **🇮🇳 Indian First** | Lakh/Crore numbering, Cheque-style Words, and GSTIN-to-State mapping. |
 | **Customizable** | Personalize with your logo, signature, and color themes. |
@@ -35,7 +36,8 @@ To empower freelancers, small businesses, and shop owners with a tool that:
 
 ### Advanced
 - [[Dashboard]] - Understanding the analytics.
-- [[Reports]] - Exporting data and viewing financial reports (GSTR-1/3B).
+- [[Reports]] - Exporting data and viewing financial reports (GSTR-1/3B, TDS 26AS, Tally XML).
+- [[MCP Server]] - Connecting AI assistants to InvoBharat via `invobharat-mcp`.
 - [[Audit Logs]] - Tracking changes for compliance.
 - [[Settings]] - Configuration, Backups, and Customization.
 
